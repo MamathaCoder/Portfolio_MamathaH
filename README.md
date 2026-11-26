@@ -1,0 +1,21 @@
+# Mamatha H — Portfolio
+
+Personal portfolio for Mamatha H, full-stack developer and Python educator in Bengaluru.
+Built with React 19, Vite, GSAP (ScrollTrigger + SplitText) and Lenis.
+
+## Develop
+
+```bash
+npm install
+npm run dev
+```
+
+## Editing content
+
+All copy, links and project data live in `src/data/content.js`.
+
+- `profile.linkedin` — add the LinkedIn URL to show LinkedIn links.
+- `profile.resume` — add `resume.pdf` to `public/` and set this to `/resume.pdf` to show the résumé link.
+- `projects[].live` — add a live URL to show "Visit live site".
+
+Project demo videos and their posters are in `public/videos/`.
